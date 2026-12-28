@@ -1,0 +1,6 @@
+{
+  "host": "nas.example.com",
+  "user": "album-user",
+  "volume": "Photos",
+  "folder": "MyAlbums"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>MyAlbums</string>
+	<key>CFBundleExecutable</key>
+	<string>MyAlbums</string>
+	<key>CFBundleIconFile</key>
+	<string>MyAlbums.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.myalbums.frame</string>
+	<key>CFBundleName</key>
+	<string>MyAlbums</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.3</string>
+	<key>CFBundleVersion</key>
+	<string>10</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSMultipleInstancesProhibited</key>
+	<true/>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>连接你设置的 SMB 共享盘，读取相册中的照片。</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>从你设置的照片文件夹读取照片并全屏轮播。</string>
+</dict>
+</plist>
