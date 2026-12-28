@@ -1,0 +1,14 @@
+.build/
+.swiftpm/
+.DS_Store
+dist/
+Share.json
+*.local.json
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.app/
+*.xcuserstate
+xcuserdata/
